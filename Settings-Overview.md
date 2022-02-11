@@ -6,6 +6,6 @@ Visit one of the following pages to see the filters for that tab explained
 - [System](https://github.com/NadyaNayme/TidyChat/wiki/System-Filters)
 - [Emote](https://github.com/NadyaNayme/TidyChat/wiki/Emote-Filters)
 - [Obtain](https://github.com/NadyaNayme/TidyChat/wiki/Obtain-Filters)
-- Loot
+- [Loot](https://github.com/NadyaNayme/TidyChat/wiki/Loot-Filters)
 - Progress
 - DoH/DoL

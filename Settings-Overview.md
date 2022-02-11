@@ -8,4 +8,4 @@ Visit one of the following pages to see the filters for that tab explained
 - [Obtain](https://github.com/NadyaNayme/TidyChat/wiki/Obtain-Filters)
 - [Loot](https://github.com/NadyaNayme/TidyChat/wiki/Loot-Filters)
 - [Progress](https://github.com/NadyaNayme/TidyChat/wiki/Progress-Filters)
-- DoH/DoL (currently Crafting)
+- [DoH/DoL (currently Crafting)](https://github.com/NadyaNayme/TidyChat/wiki/Crafting-Filters)

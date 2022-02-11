@@ -1,4 +1,4 @@
-# Welcome to the TidyChat settings explanation wiki!
+# Settings
 
 Visit one of the following pages to see the filters for that tab explained
 

@@ -1,6 +1,6 @@
 ## How Tidy Chat Works
 
-Tidy Chat does not filter specific messages. Repeat after me: Tidy Chat does not work by filtering specific messages.
+Tidy Chat does not filter specific messages. Please repeat after me: Tidy Chat does not work by filtering specific messages.
 
 Tidy Chat works by blocking *any and all* messages to the specific channels and then whitelists a handful of messages that are considered to be "useful". If Tidy Chat is blocking a message you consider to be useful - please request for a show-filter to be added by opening a Github issue or submitting feedback. Including the _exact message text_ is extremely helpful and will increase the likelihood of the filter being added quickly.
 

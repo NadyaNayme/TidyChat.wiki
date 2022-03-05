@@ -1,4 +1,13 @@
-# Settings
+## How Tidy Chat Works
+
+Tidy Chat does not filter specific messages. Repeat after me: Tidy Chat does not work by filtering specific messages.
+
+Tidy Chat works by blocking *any and all* messages to the specific channels and then whitelists a handful of messages that are considered to be "useful". If Tidy Chat is blocking a message you consider to be useful - please request for a show-filter to be added by opening a Github issue or submitting feedback. Including the _exact message text_ is extremely helpful and will increase the likelihood of the filter being added quickly.
+
+In addition, Tidy Chat works by checking received messages against dozens of handwritten Regex and Substring checks. Tidy Chat does not read from game data and in some cases even goes _out of its way_ to avoid reading from game data. This is by design - to keep Tidy Chat "dumb enough" that anyone can maintain it in my absence and so that it should never break between patches or game updates. There are some downsides to this approach but I consider it a worthwhile tradeoff.
+
+
+## Settings
 
 Visit one of the following pages to see the filters for that tab explained
 

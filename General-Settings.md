@@ -44,7 +44,7 @@ The Novice Network join message is quite lengthy - similar to default `/instance
 
 # Uncategorized Filters
 
-## Show "<arena will be sealed off" type messages
+## Show "<arena> will be sealed off" type messages
 
 See [Issue #14](https://github.com/NadyaNayme/TidyChat/issues/14). This exists for compatibility with Cactbot's RaidBoss plugin. In some instances, mostly Eureka, RaidBoss needs the ability to read the arena messages to determine the start time of a boss and accurately provide a timeline of boss mechanics. While there are likely other incompatibilities caused by Tidy Chat this one is one of the known ones and was added for compatibility.
 

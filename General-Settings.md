@@ -44,6 +44,10 @@ The Novice Network join message is quite lengthy - similar to default `/instance
 
 # Uncategorized Filters
 
+## Show "<arena will be sealed off" type messages
+
+See [Issue #14](https://github.com/NadyaNayme/TidyChat/issues/14). This exists for compatibility with Cactbot's RaidBoss plugin. In some instances, mostly Eureka, RaidBoss needs the ability to read the arena messages to determine the start time of a boss and accurately provide a timeline of boss mechanics. While there are likely other incompatibilities caused by Tidy Chat this one is one of the known ones and was added for compatibility.
+
 ## Hide "Teleporting to <location>..." Dalamud Debug mesages
 
 When teleporting Dalamud adds a "Teleporting to..." message that is sent to the Dalamud General channel (Debug by default). Because Condensed Commendations also sends to this channel you may end up with unwanted "Teleporting to..." spam in chat. This setting allows you to disable those messages.

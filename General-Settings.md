@@ -1,8 +1,8 @@
 # Messaging Improvements
 
-## Enable Filters
+## Enable Debug Mode
 
-Turns off Tidy chat filters when disabled. This setting should always be left on unless testing or debugging filters. This does the equivalent of uninstalling Tidy Chat by preventing all functionality - including disabling Messaging Improvements.
+Shows all filtered messages with [TidyChat] and [Debug] tags. Useful for determining if Tidy Chat is properly filtering a message or not.
 
 ## Improved /instance
 

@@ -19,3 +19,7 @@ Visit one of the following pages to see the filters for that tab explained
 - [Progress](https://github.com/NadyaNayme/TidyChat/wiki/Progress-Filters)
 - [Crafting & Gathering](https://github.com/NadyaNayme/TidyChat/wiki/Crafting-Filters)
 - [Whitelist](https://github.com/NadyaNayme/TidyChat/wiki/Whitelist)
+
+## Localization
+
+Tidy Chat is designed to work with each the Client's chat languages: Japanese, English, German, and French. While most filters have been localized to work for each language - 100% coverage has not been reached for every language. In addition, the in-game settings have yet to be translated. If you would like to help with the localization process you can provide translations on [Crowdin](https://crowdin.com/project/tidy-chat).

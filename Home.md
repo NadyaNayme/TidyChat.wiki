@@ -23,3 +23,7 @@ Visit one of the following pages to see the filters for that tab explained
 ## Localization
 
 Tidy Chat is designed to work with each the Client's chat languages: Japanese, English, German, and French. While most filters have been localized to work for each language - 100% coverage has not been reached for every language. In addition, the in-game settings have yet to be translated. If you would like to help with the localization process and are fluent in Japanese, German, or French you can help by provididing translations on [Crowdin](https://crowdin.com/project/tidy-chat).
+
+## Crashes?
+
+Tidy Chat doesn't do anything that should ever result in a crash. However... I've had two (2) reports where uninstalling and reinstalling Tidy Chat resolved the problem permanently. These crashes are almost certainly related to a corrupted configuration file - and the source of the corruption is not yet known. If you encounter any crashes where Tidy Chat is to blame please reinstall or delete your configuration file to generate a fresh one. I'm sorry for the inconvenience. If generating a new configuration file does not resolve the problem - please open an issue on this Github or contact me directly on Discord (@Nyu#0117).

@@ -20,7 +20,7 @@ When you join an area with instances you get a big paragraph explaining you have
 
 ## Display current instance in DTR Bar
 
-This will take the instance block number and display it as "Instance: 1/2/3" in the server information bar. Because Tidy Chat works by parsing chat and not by detecting game data it is not always 100% reliably able to remove itself when a user leaves an instance. Using `/instance` will always reliably set the information to the correct value or hide it if the player is no longer in an instance. You can choose to hide the `/instance` message using the `Hide /instance message` setting under the `System->"Not Spam"` settings and the DTR Bar will still work properly.
+This will take the instance block number and display it as "Instance: 1/2/3" in the server information bar. 
 
 ## Improved Player Commendations
 

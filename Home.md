@@ -6,6 +6,12 @@ If Tidy Chat is blocking a message you consider to be useful - please request fo
 
 In addition, Tidy Chat works by checking received messages against dozens of handwritten Regex and Substring checks. Tidy Chat does not read from game data and in some cases even goes _out of its way_ to avoid reading from game data. This is by design - to keep Tidy Chat "dumb enough" that anyone can maintain it in my absence and so that it should never break between patches or game updates. There are some downsides to this approach but I consider it a worthwhile tradeoff.
 
+## What Tidy Chat _Won't Do_
+
+- Block messages from other plugins. If you wish to toggle a particularly annoying or spammy plugin message off then please contact the developer in charge of the plugin and request they add a setting to toggle the message(s) off.
+- Block any messages from the Announcement channel or any of the Game Master channels.
+- Block arbitrary messages sent from other players or messages containing specific keywords. Use No Soliciting for such functionality. (Chat History is a bit of an exception to blocking messages from other players - as only repeated messages are blocked.)
+
 
 ## Settings
 

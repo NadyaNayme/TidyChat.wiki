@@ -19,7 +19,6 @@ Visit one of the following pages to see the filters for that tab explained
 
 - [Settings](https://github.com/NadyaNayme/TidyChat/wiki/Settings)
 - [Advanced/System](https://github.com/NadyaNayme/TidyChat/wiki/System-Filters)
-- [Emote](https://github.com/NadyaNayme/TidyChat/wiki/Emote-Filters)
 - [Advanced/Loot & Obtain](https://github.com/NadyaNayme/TidyChat/wiki/Loot-&-Obtain-Filters)
 - [Advanced/Loot](https://github.com/NadyaNayme/TidyChat/wiki/Loot-Filters)
 - [Advanced/Progress](https://github.com/NadyaNayme/TidyChat/wiki/Progress-Filters)

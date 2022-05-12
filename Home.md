@@ -28,4 +28,4 @@ Visit one of the following pages to see the filters for that tab explained
 
 ## Localization
 
-Tidy Chat is designed to work with each the Client's chat languages: Japanese, English, German, and French. While most filters have been localized to work for each language - 100% coverage has not been reached for every language. In addition, the in-game settings have yet to be translated. If you would like to help with the localization process and are fluent in Japanese, German, or French you can help by provididing translations on [Crowdin](https://crowdin.com/project/tidy-chat).
+Tidy Chat is designed to work with each the Client's chat languages: Japanese, English, German, and French. While most filters have been localized to work for each language - 100% coverage has not been reached for every language. In addition, the in-game settings have yet to be translated. If you would like to help with the localization process and are fluent in Japanese, German, or French you can help by providing translations on [Crowdin](https://crowdin.com/project/tidy-chat).

@@ -12,6 +12,10 @@ In addition, Tidy Chat works by checking received messages against dozens of han
 - Block any messages from the Announcement channel or any of the Game Master channels.
 - Block arbitrary messages sent from other players or messages containing specific keywords. Use No Soliciting for such functionality. (Chat History is a bit of an exception to blocking messages from other players - as only repeated messages are blocked.)
 
+## FAQ
+
+Read the [Frequently Asked Questions](https://github.com/NadyaNayme/TidyChat/wiki/FAQ).
+
 
 ## Settings
 
